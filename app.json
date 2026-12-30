@@ -1,0 +1,9 @@
+{
+  "name": "apkito-propinas",
+  "applicationId": "com.apkito.propinas",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdk": 24,
+  "targetSdk": 35,
+  "keystore": "apkito"
+}
